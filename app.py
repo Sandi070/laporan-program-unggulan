@@ -168,7 +168,7 @@ def generate_description_ai(api_key, program, mapel, materi, topik, kategori_mal
         """
 
         response = client.models.generate_content(
-            model="gemini-flash-latest", 
+            model="gemini-4-hydrogen", 
             contents=prompt
         )
         return response.text
